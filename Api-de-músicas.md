@@ -76,7 +76,7 @@ Todas as respostas da API terão o seguinte formato
 > * `"token":string` token da sessão do usuário. (obrigatório)
 ## Resposta
 > * `200 OK` Quando houver sucesso
-> * `403 Unauthorized` Quando o usuário estiver em _timeout_ ou _banido_ do chat.
+> * `403 Unauthorized` Quando o token estiver expirado/inexistente ou usuário estiver em _timeout_ ou _banido_ do chat.
 > * `404 Not Found` Quando não houver músicas tocando.
 > * `405 Method Not Allowed` Quando o método não for `POST`
 > * `429 Too Many Requests` Quando exceder o limite de requests/minuto
@@ -120,7 +120,7 @@ Todas as respostas da API terão o seguinte formato
 > * `"action_id":int` ID da ação `(0: Adicionar like, 1: Remover like, 2: Adicionar dislike, 4: Remover dislike)` (obrigatório)
 ## Resposta
 > * `200 OK` Quando houver sucesso
-> * `403 Unauthorized` Quando o usuário estiver em _timeout_ ou _banido_ do chat.
+> * `403 Unauthorized` Quando o token estiver expirado/inexistente ou usuário estiver em _timeout_ ou _banido_ do chat.
 > * `404 Not Found` Quando não houver músicas tocando.
 > * `405 Method Not Allowed` Quando o método não for `POST`
 > * `429 Too Many Requests` Quando exceder o limite de requests/minuto
@@ -142,7 +142,7 @@ Todas as respostas da API terão o seguinte formato
 > * `"action_id":int` ID da ação `(0: Pular música)` (obrigatório) 
 ## Resposta
 > * `200 OK` Quando houver sucesso
-> * `403 Unauthorized` Quando o usuário não tiver status de mod, vip ou streamer no chat.
+> * `403 Unauthorized` Quando o token estiver expirado/inexistente ou usuário não tiver status de mod, vip ou streamer no chat.
 > * `404 Not Found` Quando não houver músicas tocando.
 > * `405 Method Not Allowed` Quando o método não for `POST`
 > * `429 Too Many Requests` Quando exceder o limite de requests/minuto
