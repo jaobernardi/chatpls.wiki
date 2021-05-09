@@ -106,7 +106,8 @@ Todas as respostas da API terão o seguinte formato
     "data": {
         "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
         "likes": 0,
-        "dislikes": 0
+        "dislikes": 0,
+        "time": 0
     }
 }
 ```
