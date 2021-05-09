@@ -96,7 +96,6 @@ Todas as respostas da API terão o seguinte formato
 > Não há argumentos.
 ## Resposta
 > * `200 OK` Quando houver sucesso
-> * `403 Unauthorized` Quando o usuário estiver _banido_ do chat.
 > * `404 Not Found` Quando não houver músicas tocando.
 > * `429 Too Many Requests` Quando exceder o limite de requests/minuto
 ```json
